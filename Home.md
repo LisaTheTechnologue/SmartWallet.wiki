@@ -18,4 +18,4 @@ Learning Kotlin
 
 ## 1 wk after:
 Design in Android Studio
-1. https://drive.google.com/file/d/0B2Q5kBLhQDkBUkdzYW1XRFVJa2c/view?usp=sharing
+1. [Start Page](https://drive.google.com/file/d/0B2Q5kBLhQDkBUkdzYW1XRFVJa2c/view?usp=sharing)
